@@ -1,0 +1,604 @@
+HTML: 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Promodix Cyber &amp; Networks Solutions</title>
+  <link rel="stylesheet" href="Day02.css">
+</head>
+<body>
+
+  
+  <header class="top-header">
+
+    
+    <div class="brand-header">
+      <div class="brand-spacer"></div>
+
+      <div class="brand-center">
+        <div class="logo-text-block">
+          <span class="logo-main">PROMODIX</span>
+          <span class="logo-sub">Cyber &amp; Networks Solutions</span>
+          <span class="logo-motto">INTELLIGENT CYBER DEFENSE &amp; RESILIENT NETWORKS</span>
+        </div>
+
+        <span class="brand-divider">|</span>
+        <span class="brand-tagline-right">Security &amp; Network Hub</span>
+      </div>
+
+      <div class="brand-right">
+        <a href="https://www.facebook.com/share/1AFPYHfQtF/?mibextid=wwXIfr" target="_blank" class="fb-btn">Join Our Facebook</a>
+      </div>
+    </div>
+
+    
+    <nav class="navbar">
+      <div class="nav-links">
+        <a href="#home">HOME</a>
+        <a href="#about">ABOUT</a>
+        <div class="dropdown">
+          <button class="dropbtn" type="button">SERVICES &#9662;</button>
+          <div class="dropdown-content">
+            <a href="#cyber-services">Cybersecurity &amp; Network Defense</a>
+            <a href="#software-services">Software Engineering &amp; QA</a>
+            <a href="#plans">Service Tiers</a>
+          </div>
+        </div>
+        <a href="#gallery">GALLERY</a>
+        <a href="#blog">BLOG</a>
+        <a href="#contact">CONTACT</a>
+      </div>
+    </nav>
+
+  </header>
+
+  
+  <div class="container" id="home">
+
+    <span class="status-tag">24/7 NOC &amp; SOC</span>
+
+    <div class="hero-banner">
+      <h1>Promodix Cyber &amp; Networks Solutions</h1>
+      <p>Intelligent Cyber Defense, Resilient Networks &amp; Secure Software.</p>
+    </div>
+
+    
+    <div class="box clearfix" id="about">
+      <div class="float-note">
+        <strong>99.99%</strong>
+        <span>Uptime SLA</span>
+      </div>
+      <h2>About Us</h2>
+      <p>
+        <strong>Promodix Cyber &amp; Networks Solutions</strong> is an end-to-end cybersecurity, network defense, and software engineering firm. We help businesses protect critical digital assets, fortify network infrastructures, and build secure, high-performing web and mobile applications.
+      </p>
+    </div>
+
+   
+    <div class="box" id="services">
+      <h2>Our Core Services</h2>
+
+      <div class="service-group" id="cyber-services">
+        <h3>1. Cybersecurity &amp; Network Defense</h3>
+        <ul class="service-list">
+          <li><strong>Cyber Security &amp; Ethical Hacking:</strong> Proactive offensive security assessments to identify and close exploitable gaps before attackers find them.</li>
+          <li><strong>Vulnerability Assessment and Penetration Testing (VAPT):</strong> Comprehensive security testing across web applications, APIs, networks, and servers with actionable remediation reports.</li>
+          <li><strong>Cyber Security Consultancy:</strong> Strategic security guidance, risk assessments, compliance readiness, and security architecture planning for organizations.</li>
+          <li><strong>Networking Security Service (NSS):</strong> Enterprise firewall deployment, VPN configuration, network segmentation, intrusion prevention, and router/switch hardening.</li>
+        </ul>
+      </div>
+
+      <div class="service-group" id="software-services">
+        <h3>2. Software Engineering &amp; Quality Assurance</h3>
+        <ul class="service-list">
+          <li><strong>Software Development:</strong> Custom, security-first web and enterprise software solutions built for scalability and reliability.</li>
+          <li><strong>Mobile App Development:</strong> Cross-platform and native iOS/Android mobile applications designed with secure authentication and data protection.</li>
+          <li><strong>Ecommerce Solution:</strong> Full-featured, PCI-aware online storefronts with secure payment gateway integration, inventory management, and high-speed performance.</li>
+          <li><strong>Software Testing:</strong> End-to-end manual and automated functional, performance, and security QA testing to ensure bug-free releases.</li>
+          <li><strong>Software Maintenance:</strong> Ongoing system monitoring, security patching, bug fixes, performance optimization, and version upgrades.</li>
+        </ul>
+      </div>
+    </div>
+
+    
+    <div class="box" id="plans">
+      <h2>Enterprise Service Tiers</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Tier</th>
+            <th>Architecture &amp; Service Scope</th>
+            <th>Response SLA</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Promodix NetCore</strong></td>
+            <td>Enterprise LAN/WAN, NSS Firewall Hardening &amp; Routing</td>
+            <td>4-Hour On-Site / Remote</td>
+          </tr>
+          <tr>
+            <td><strong>Promodix CyberShield</strong></td>
+            <td>VAPT, Ethical Hacking, Software QA &amp; 24/7 SOC Triage</td>
+            <td>15-Minute SOC Triage</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    
+    <div class="box" id="contact">
+      <h2>Connect With Our Engineers / Apply</h2>
+      <p class="alert-text">Direct advisory desk: <a href="mailto:promodd23@gmail.com">promodd23@gmail.com</a></p>
+
+      <form>
+        <label for="client-name">Full Name or Organization</label>
+        <input id="client-name" type="text" placeholder="Example: Apex Systems Ltd." required>
+
+        <label for="client-scope">Primary Requirement</label>
+        <input id="client-scope" type="text" placeholder="Example: VAPT Audit, NSS Firewall Setup, or Web/App Development" required>
+
+        <label for="client-brief">Project Brief or Inquiry</label>
+        <textarea id="client-brief" rows="3" placeholder="Share your network size, software goals, or security requirements..."></textarea>
+
+        <button type="submit" class="submit-btn">Submit Inquiry</button>
+      </form>
+    </div>
+
+  </div>
+
+  <footer class="footer">
+    <p>&copy; 2026 Promodix Cyber &amp; Networks Solutions. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>  
+
+
+CSS:
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f1f5f9;
+  color: #1e293b;
+  line-height: 1.6;
+}
+
+
+.top-header {
+  background-color: #ffffff;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 3px 12px rgba(15, 23, 42, 0.12);
+}
+
+
+.brand-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 5%;
+  background-color: #ffffff;
+}
+
+.brand-spacer {
+  width: 170px;
+}
+
+.brand-center {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.logo-text-block {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+}
+
+.logo-main {
+  font-size: 1.9rem;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  background: linear-gradient(90deg, #38bdf8 0%, #6366f1 55%, #7c3aed 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.logo-sub {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #4f46e5;
+}
+
+.logo-motto {
+  font-size: 0.56rem;
+  letter-spacing: 0.8px;
+  color: #64748b;
+  margin-top: 2px;
+}
+
+.brand-divider {
+  font-size: 1.8rem;
+  color: #cbd5e1;
+  font-weight: 300;
+}
+
+.brand-tagline-right {
+  font-size: 1.15rem;
+  font-weight: 500;
+  background: linear-gradient(90deg, #38bdf8, #7c3aed);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.brand-right {
+  width: 170px;
+  text-align: right;
+}
+
+.fb-btn {
+  display: inline-block;
+  padding: 8px 16px;
+  border: 1.5px solid #ef4444;
+  color: #ef4444;
+  text-decoration: none;
+  font-size: 0.85rem;
+  font-weight: 600;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+}
+
+.fb-btn:hover {
+  background-color: #ef4444;
+  color: #ffffff;
+}
+
+
+.navbar {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  padding: 10px 8%;
+  background: linear-gradient(90deg, #4db8e8 0%, #6382d6 50%, #7c5fa8 100%);
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.navbar .nav-links > a,
+.dropbtn {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 0.88rem;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 8px 12px;
+  border-radius: 4px;
+  transition: background-color 0.2s;
+}
+
+.navbar .nav-links > a:hover,
+.dropdown:hover .dropbtn {
+  background-color: rgba(255, 255, 255, 0.18);
+}
+
+
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  left: 0;
+  top: 100%;
+  background-color: #ffffff;
+  min-width: 245px;
+  border-radius: 6px;
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.2);
+  overflow: hidden;
+  z-index: 1001;
+}
+
+.dropdown-content a {
+  display: block;
+  color: #1e293b;
+  text-decoration: none;
+  padding: 11px 16px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.dropdown-content a:hover {
+  background-color: #f0f9ff;
+  color: #0284c7;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+
+.container {
+  max-width: 1040px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+
+.status-tag {
+  display: inline-block;
+  background-color: #4f46e5;
+  color: #ffffff;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  padding: 5px 12px;
+  border-radius: 4px;
+  margin-bottom: 12px;
+}
+
+
+.hero-banner {
+  background: linear-gradient(135deg, #0f172a 0%, #312e81 100%);
+  color: #ffffff;
+  padding: 45px 35px;
+  border-radius: 10px;
+  margin-bottom: 25px;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.15);
+  border-left: 6px solid #38bdf8;
+}
+
+.hero-banner h1 {
+  font-size: 2.1rem;
+  margin-bottom: 10px;
+  color: #ffffff;
+}
+
+.hero-banner p {
+  font-size: 1.1rem;
+  color: #cbd5e1;
+}
+
+
+.box {
+  background-color: #ffffff;
+  padding: 28px 30px;
+  border-radius: 8px;
+  margin-bottom: 24px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.05);
+}
+
+.box h2 {
+  font-size: 1.45rem;
+  color: #0f172a;
+  margin-bottom: 16px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #e2e8f0;
+}
+
+
+.clearfix::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+.float-note {
+  float: right;
+  background-color: #f5f3ff;
+  border: 1px solid #ddd6fe;
+  border-left: 4px solid #7c3aed;
+  padding: 14px 20px;
+  border-radius: 6px;
+  text-align: center;
+  margin-left: 20px;
+  margin-bottom: 10px;
+}
+
+.float-note strong {
+  display: block;
+  font-size: 1.5rem;
+  color: #6d28d9;
+}
+
+.float-note span {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #334155;
+}
+
+
+.service-group {
+  margin-top: 20px;
+}
+
+.service-group h3 {
+  font-size: 1.15rem;
+  color: #4f46e5;
+  background-color: #eef2ff;
+  padding: 8px 14px;
+  border-left: 4px solid #6366f1;
+  border-radius: 4px;
+  margin-bottom: 12px;
+}
+
+.service-list {
+  list-style: none;
+  padding-left: 0;
+}
+
+.service-list li {
+  position: relative;
+  padding: 10px 14px 10px 28px;
+  margin-bottom: 8px;
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  font-size: 0.96rem;
+}
+
+.service-list li::before {
+  content: "▸";
+  position: absolute;
+  left: 12px;
+  color: #0284c7;
+  font-weight: bold;
+}
+
+.service-list li strong {
+  color: #0f172a;
+}
+
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+th, td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+th {
+  background: linear-gradient(90deg, #0284c7, #6d28d9);
+  color: #ffffff;
+  font-weight: 600;
+}
+
+tr:nth-child(even) {
+  background-color: #f8fafc;
+}
+
+tr:hover {
+  background-color: #f0f9ff;
+}
+
+
+.alert-text {
+  background-color: #eef2ff;
+  border-left: 4px solid #4f46e5;
+  padding: 10px 14px;
+  border-radius: 4px;
+  margin-bottom: 18px;
+  font-weight: 500;
+}
+
+.alert-text a {
+  color: #4338ca;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.alert-text a:hover {
+  text-decoration: underline;
+}
+
+form label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #334155;
+  font-size: 0.92rem;
+}
+
+form input,
+form textarea {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 16px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 0.95rem;
+  transition: border-color 0.2s;
+}
+
+form input:focus,
+form textarea:focus {
+  outline: none;
+  border-color: #6366f1;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.15);
+}
+
+.submit-btn {
+  background: linear-gradient(90deg, #0284c7, #6d28d9);
+  color: #ffffff;
+  border: none;
+  padding: 12px 24px;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.submit-btn:hover {
+  opacity: 0.92;
+}
+
+
+.footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #0f172a;
+  color: #94a3b8;
+  font-size: 0.9rem;
+  margin-top: 40px;
+}
+
+
+@media (max-width: 900px) {
+  .brand-header,
+  .navbar {
+    flex-direction: column;
+    gap: 12px;
+    text-align: center;
+  }
+
+  .brand-spacer {
+    display: none;
+  }
+
+  .brand-right {
+    width: auto;
+    text-align: center;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .float-note {
+    float: none;
+    margin-left: 0;
+    margin-bottom: 16px;
+  }
+}
